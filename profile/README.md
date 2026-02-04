@@ -1,6 +1,6 @@
 # RideRadar - Event Finder
 
-<img src="assets/logo.png" width="200">
+<img src="/assets/logo.png" width="200">
 
 RideRadar is a Flutter-based event calendar that tracks BMX competitions worldwide. Discover events, filter by type, set location radius, and never miss a event again!
 
@@ -16,7 +16,7 @@ RideRadar is a Flutter-based event calendar that tracks BMX competitions worldwi
 
 | Calendar View                                    | Event Details                                 | Location Filter                             |
 | ------------------------------------------------ | --------------------------------------------- | ------------------------------------------- |
-| <img src="assets/calendar_page.png" width="200"> | <img src="assets/event_page.png" width="200"> | <img src="assets/map_page.png" width="200"> |
+| <img src="/assets/calendar_page.png" width="200"> | <img src="/assets/event_page.png" width="200"> | <img src="/assets/map_page.png" width="200"> |
 
 ## Key Functionality 🚀
 
